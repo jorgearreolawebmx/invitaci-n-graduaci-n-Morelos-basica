@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b2239">
+<title>Graduación 2021–2027 · Escuela Primaria Morelos</title>
+<link rel="stylesheet" href="css/styles.css?v=1">
+</head>
+<body class="locked">
+
+<div class="intro" id="intro">
+  <img src="assets/escuela-morelos-logo.webp" alt="" width="120" height="120">
+  <p class="kicker">Escuela Primaria Morelos</p>
+  <h1>Estás invitado<br>a nuestra graduación</h1>
+  <button class="btn" id="open" type="button">Abrir invitación</button>
+  <small>Se reproducirá música</small>
+</div>
+
+<main>
+  <section class="hero">
+    <img class="logo" src="assets/escuela-morelos-logo.webp" alt="Logotipo de la Escuela Primaria Morelos" width="100" height="100">
+    <p class="kicker">Escuela Primaria Morelos</p>
+    <h2 class="title">Nuestra Graduación</h2>
+    <p class="gen">Generación 2021 – 2027</p>
+    <img class="foto" src="assets/foto-generacion-20-alumnos.webp" alt="Fotografía grupal de la generación 2021–2027" width="1664" height="945">
+  </section>
+
+  <section class="card">
+    <p>Hoy termina una etapa llena de descubrimientos, juegos y amistades. Gracias a nuestras familias y maestros por acompañarnos en cada paso.</p>
+    <p><em>Queremos compartir contigo este momento tan especial.</em></p>
+  </section>
+
+  <section class="info">
+    <p class="kicker">Sábado</p>
+    <p class="dia">17</p>
+    <p class="mes">de julio de 2027 · 10:00 a. m.</p>
+    <hr>
+    <p class="kicker">Auditorio IMAC</p>
+    <address>Av. Adolfo Ruiz Cortines 2903<br>Col. Obrero Campesina<br>Xalapa, Veracruz</address>
+    <a class="btn btn--line" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Auditorio+IMAC+Av.+Adolfo+Ruiz+Cortines+2903+Obrero+Campesina+Xalapa+Veracruz">Ver ubicación</a>
+  </section>
+
+  <section class="info">
+    <p class="kicker">Faltan</p>
+    <div class="cd" id="cd" role="timer" aria-live="off">
+      <div><b id="cd-d">000</b><span>días</span></div>
+      <div><b id="cd-h">00</b><span>horas</span></div>
+      <div><b id="cd-m">00</b><span>min</span></div>
+      <div><b id="cd-s">00</b><span>seg</span></div>
+    </div>
+    <p id="cd-done" hidden>Hoy es el gran día</p>
+  </section>
+
+  <footer>
+    <p class="fin">¡Te esperamos!</p>
+    <p class="sub">Escuela Primaria Morelos · <em>Transformar educando</em></p>
+  </footer>
+</main>
+
+<button class="music" id="music" type="button" aria-pressed="false" aria-label="Reproducir música"><span class="i-play">♪</span><span class="i-pause">❚❚</span></button>
+<audio id="audio" src="assets/musica-demo.mp3" preload="none" loop></audio>
+
+<script src="js/app.js?v=1"></script>
+</body>
+</html>

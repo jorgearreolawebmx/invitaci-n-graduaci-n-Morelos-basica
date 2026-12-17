@@ -1,0 +1,2 @@
+INVITACION SENCILLA - Escuela Primaria Morelos 2021-2027
+Sube la carpeta a GitHub y activa Pages (main, raiz). Datos ficticios. El MP3 es de muestra: reemplazalo por musica con licencia (assets/musica-demo.mp3).
